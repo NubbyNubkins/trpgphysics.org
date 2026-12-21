@@ -29,42 +29,44 @@
 <section class="masthead"><div class="wrap"><h1>Equations explained</h1><p class="lede">Every equation used by the framework, with a statement of what it does, the role it plays here, and who first wrote it down.</p></div></section>
 <main id="main" class="wrap">
 <figure class="pull"><blockquote><p>An equation that fits already exists, so maybe the equation is correct but the interpretation of the equation is wrong.</p></blockquote><figcaption>Matthew Gelfman</figcaption></figure>
-<p>The framework is summarised by a single action. Most of its terms are the established physics of general relativity and the Standard Model; the framework contributes the containment field, the scale field and the relational form of the lepton masses. Part I explains the action term by term. Part II explains the further equations used to compare the framework with measurement. The complete derivations are on the <a href="math.html">Mathematics</a> page.</p>
-<div class="eq big">S<sub>TRPG</sub> = ∫ d⁴x √(−g) [ (c⁴/16πG) R − ρ<sub>Λ</sub> − ½(∂P)² − (λ/4) v⁴ (P² − 1)² − (∂σ)² − ¼ F<sub>μν</sub>F<sup>μν</sup> + ψ̄ iγ<sup>μ</sup>D<sub>μ</sub> ψ − g<sub>P</sub> P ψ̄<sub>q</sub>ψ<sub>q</sub> − (√2/v<sub>H</sub>) ℓ̄ S<sub>ℓ</sub>² ℓ H + quark Yukawa terms ]</div>
-<div class="toc" role="navigation" aria-label="Contents"><h2>Part I. The action, term by term</h2><ul><li><a href="#e1">Gravity</a></li><li><a href="#e2">Cosmic baseline</a></li><li><a href="#e3">Containment field</a></li><li><a href="#e4">Scale field</a></li><li><a href="#e5">Forces</a></li><li><a href="#e6">Matter</a></li><li><a href="#e7">Containment coupling</a></li><li><a href="#e8">Lepton masses</a></li><li><a href="#e9">Quark masses</a></li></ul><h2>Part II. Equations used for comparison with experiment</h2><ul><li><a href="#e10">Relational distance</a></li><li><a href="#e11">Koide relation</a></li><li><a href="#e12">Neutrino masses</a></li><li><a href="#e13">Containment balance (bag model)</a></li><li><a href="#e14">Stellar structure (TOV)</a></li><li><a href="#e15">Quark-matter equation of state</a></li><li><a href="#e16">Tidal deformability</a></li><li><a href="#e17">Compactness and Buchdahl's limit</a></li><li><a href="#e18">Friedmann equation</a></li><li><a href="#e19">Resistance of space</a></li><li><a href="#e20">Entanglement area law and Jacobson's argument</a></li><li><a href="#e21">Entangled correlations</a></li><li><a href="#e22">Uncertainty</a></li><li><a href="#e23">Anomaly cancellation</a></li><li><a href="#e24">Crossing-wave geometry</a></li><li><a href="#e25">Black-hole ringdown</a></li><li><a href="#e26">Lepton lifetimes</a></li><li><a href="#e27">Cabibbo relation</a></li></ul></div>
-<h2>Part I. The action, term by term</h2>
+<p>The framework is written as two actions (paper version 1.4.4, Section 3): a fundamental one, valid from the grain of space down, and an effective one for the inside of hadrons and compact stars. Units are natural (ħ = c = 1) and the metric signature is (+, −, −, −). Most terms of the fundamental action are the established physics of general relativity and the Standard Model; the framework contributes the relational form of the lepton masses and the far-side states, and the effective action contributes the containment field P. A scale field that earlier drafts had is dropped. Part I explains the terms of the two actions one by one. Part II explains the further equations used to compare the framework with measurement. The complete derivations are on the <a href="math.html">Mathematics</a> page.</p>
+<div class="eq big">S = ∫ d⁴x √(−g) [ ½ M̄<sub>P</sub>² R − ¼ Σ F² + Σ ψ̄ iγ<sup>μ</sup>D<sub>μ</sub> ψ + |DH|² − V(H) − ( (√2/v<sub>H</sub>) L̄<sub>L</sub> S<sub>ℓ</sub>² e<sub>R</sub> H + quark terms + far-side terms + h.c. ) − ½ (M<sub>N</sub> N̄<sup>c</sup>N + h.c.) ]</div>
+<div class="eq big">S<sub>eff</sub> = ∫ d⁴x √(−g) [ q̄ iγ<sup>μ</sup>∂<sub>μ</sub> q + ½(∂P)² − (λ/4)(P² − v²)² − g<sub>P</sub> P q̄q ]</div>
+<p class="note">Both actions are as printed in the paper, Section 3. M<sub>Pl</sub> = G<sup>−1/2</sup> = 1.22 × 10¹⁹ GeV is the Planck energy, M̄<sub>P</sub> = (8πG)<sup>−1/2</sup> = 2.44 × 10¹⁸ GeV the reduced Planck mass, and the grain of space is E<sub>grain</sub> = M<sub>Pl</sub>/√2 = 8.63 × 10¹⁸ GeV. Every term has mass dimension four. The first action is the fundamental one; S<sub>eff</sub> is the effective one for hadrons and compact stars.</p>
+<div class="toc" role="navigation" aria-label="Contents"><h2>Part I. The two actions, term by term</h2><ul><li><a href="#e1">Gravity</a></li><li><a href="#e2">Cosmic baseline (not a term)</a></li><li><a href="#e3">Containment field</a></li><li><a href="#e4">Relational scale (not a field)</a></li><li><a href="#e5">Forces</a></li><li><a href="#e6">Matter</a></li><li><a href="#e7">Containment coupling</a></li><li><a href="#e8">Lepton masses</a></li><li><a href="#e9">Quark masses</a></li><li><a href="#e9a">Far side and neutrinos</a></li></ul><h2>Part II. Equations used for comparison with experiment</h2><ul><li><a href="#e10">Relational distance</a></li><li><a href="#e11">Koide relation</a></li><li><a href="#e12">Neutrino masses</a></li><li><a href="#e13">Containment balance (bag model)</a></li><li><a href="#e14">Stellar structure (TOV)</a></li><li><a href="#e15">Quark-matter equation of state</a></li><li><a href="#e16">Tidal deformability</a></li><li><a href="#e17">Compactness and Buchdahl's limit</a></li><li><a href="#e18">Friedmann equation</a></li><li><a href="#e19">Resistance of space</a></li><li><a href="#e20">Entanglement area law and Jacobson's argument</a></li><li><a href="#e21">Entangled correlations</a></li><li><a href="#e22">Uncertainty</a></li><li><a href="#e23">Anomaly cancellation</a></li><li><a href="#e24">Crossing-wave geometry</a></li><li><a href="#e25">Black-hole ringdown</a></li><li><a href="#e26">Lepton lifetimes</a></li><li><a href="#e27">Cabibbo relation</a></li></ul></div>
+<h2>Part I. The two actions, term by term</h2>
 <section class="eqentry" id="e1">
 <h3>1. Gravity</h3>
-<div class="eq">(c⁴/16πG) R</div>
+<div class="eq">½ M̄<sub>P</sub>² R</div>
 <dl class="eqdl">
-<dt>What it does</dt><dd>The Einstein–Hilbert term. R is the curvature of spacetime; varying it gives Einstein's field equations, which say that energy and momentum curve spacetime and that curvature guides motion.</dd>
-<dt>Role in the framework</dt><dd>The term is not added by hand. It is the large-scale consequence of entanglement in the medium: an entanglement entropy proportional to boundary area, together with the Clausius relation at local horizons, implies Einstein's equations.</dd>
-<dt>Origin</dt><dd>Einstein (1915); Hilbert (1915); the thermodynamic derivation is Jacobson (1995).</dd>
+<dt>What it does</dt><dd>The Einstein–Hilbert term, written with the reduced Planck mass M̄<sub>P</sub>. R is the curvature of spacetime; varying it gives Einstein’s field equations, which say that energy and momentum curve spacetime and that curvature guides motion.</dd>
+<dt>Role in the framework</dt><dd>The curvature term is not put in by hand. It emerges from entanglement (paper, Section 4). The entanglement route (Jacobson, 1995) yields only the trace-free part of Einstein’s equations, with the cosmological constant appearing as a constant of integration; the metric is therefore varied at fixed volume element (unimodular gravity).</dd>
+<dt>Origin</dt><dd>Einstein (1915); Hilbert (1915); the thermodynamic derivation is Jacobson (1995); unimodular gravity: Einstein (1919), van der Bij, van Dam and Ng (1982), Henneaux and Teitelboim (1989), Weinberg (1989).</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-efe">Einstein's field equations</a>.</p>
 </section><section class="eqentry" id="e2">
-<h3>2. Cosmic baseline</h3>
-<div class="eq">− ρ<sub>Λ</sub></div>
+<h3>2. Cosmic baseline (not a term of the action)</h3>
+<div class="eq">no term: a constant of integration</div>
 <dl class="eqdl">
 <dt>What it does</dt><dd>A constant energy density that fills all of space. It drives the present accelerating expansion.</dd>
-<dt>Role in the framework</dt><dd>Read as the baseline resistance of the medium at the largest scale. Its value, about 3.3 × 10⁻⁴² MeV/fm³, corresponds to an energy scale of 2.24 meV, which lies within the range of the predicted neutrino masses. On the main line its size is set by the grain and the horizon of space together (√(grain × horizon) = 3.5 meV); its value is measured, and no law for how it changes is derived.</dd>
-<dt>Origin</dt><dd>Einstein (1917); measured value from Planck (2018).</dd>
+<dt>Role in the framework</dt><dd>The action has no cosmological-constant term. With gravity from entanglement, Einstein’s equations come out in their trace-free form, so the constant part of stored field energy, including the constant part of V(H), does not gravitate as vacuum energy, and the cosmological constant is a constant of integration fixed once. Whether this protection survives quantum corrections is debated, and it is not claimed. Its measured size, about 3.3 × 10⁻⁴² MeV/fm³, corresponds to an energy scale of 2.24 meV. On the main line the size of dark energy is set by the two ends of space together, the grain and the horizon: √(grain × horizon) = 3.5 meV against 2.24 meV measured, the relation of Cohen, Kaplan and Nelson (1999); this agreement in size is not counted as a derivation, and the amount stays one measured number. No law for how it changes is derived.</dd>
+<dt>Origin</dt><dd>Einstein (1917; 1919); measured value from Planck (2018).</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-unimodular">Why the vacuum's energy does not weigh</a>.</p>
 </section><section class="eqentry" id="e3">
 <h3>3. Containment field</h3>
-<div class="eq">− ½(∂P)² − (λ/4) v⁴ (P² − 1)²</div>
+<div class="eq">½(∂P)² − (λ/4)(P² − v²)²   (effective action S<sub>eff</sub> only)</div>
 <dl class="eqdl">
-<dt>What it does</dt><dd>A scalar field P with two states: P = 1 outside hadrons and P = 0 inside. The energy difference between the two states is a pressure that confines quarks.</dd>
-<dt>Role in the framework</dt><dd>This is the containment principle written as a field. The depth of the potential equals the pressure B = 60 (57–64) MeV/fm³, set by the proton and Δ masses; its curvature is set by the lightest glueball (1.71–1.73 GeV). Together they give λ ≈ 1160–1210 and v ≈ 35 MeV, with a wall thickness of about 0.11 fm. Nothing is adjusted.</dd>
+<dt>What it does</dt><dd>A scalar field P, an effective field of the strong force in the manner of Friedberg and Lee (1977). It describes the gluon vacuum inside hadrons and compact stars and is not added to the fundamental action, so the strong force is not counted twice. It has mass dimension one. The depth of its potential, λv⁴/4, is the containment pressure B.</dd>
+<dt>Role in the framework</dt><dd>This is the containment principle written as a field. B = 60 (57–64) MeV/fm³ is set by the proton and Δ masses; the stiffness of the field, √(2λ) v, is the lightest glueball, whose mass from lattice calculations is 1.71 to 1.73 GeV. With B from the proton, λ ≈ 1160 to 1210 and v ≈ 35 MeV. No parameter is tuned. A quartic coupling this large is far beyond the range where loop corrections are small, so S<sub>eff</sub> is used only as a classical, mean-field description of the bag, as Friedberg and Lee used it, and not as a weakly coupled quantum field theory.</dd>
 <dt>Origin</dt><dd>Friedberg and Lee (1977), soliton bag model; glueball mass from Morningstar and Peardon (1999).</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-containment">The containment field (the bubble wall)</a>.</p>
 </section><section class="eqentry" id="e4">
-<h3>4. Scale field</h3>
-<div class="eq">− (∂σ)²,  m = m₀ e<sup>2σ</sup></div>
+<h3>4. Relational scale (not a field)</h3>
+<div class="eq">S = ½ ln(m<sub>1</sub>/m<sub>2</sub>)</div>
 <dl class="eqdl">
-<dt>What it does</dt><dd>A field that records the scale at which a mass is viewed. Shifting σ multiplies all masses by the same factor.</dd>
-<dt>Role in the framework</dt><dd>This is the relational-scale principle. It makes the distance between two masses S = ½ ln(m₁/m₂), the only measure unchanged by a common rescaling. The geometry of this scale space is not fixed but follows the superposition of waves, and averages to flat.</dd>
+<dt>What it does</dt><dd>A coordinate on mass ratios: the distance between two masses that is unchanged by a common rescaling of all masses.</dd>
+<dt>Role in the framework</dt><dd>A scale field σ, which coupled to nothing, was in earlier drafts and is dropped: the relational scale S = ½ ln(m<sub>1</sub>/m<sub>2</sub>) is a coordinate on mass ratios, not a field, so it appears in neither action. It is the only scale-fair distance between two masses (paper, Section 2).</dd>
 <dt>Origin</dt><dd>Running with scale: Gell-Mann and Low (1954), Wilson (1971).</dd>
-</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-distance">Relational distance and the scale field</a>.</p>
+</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-distance">Relational distance</a>.</p>
 </section><section class="eqentry" id="e5">
 <h3>5. Forces</h3>
 <div class="eq">− ¼ F<sub>μν</sub>F<sup>μν</sup></div>
@@ -74,27 +76,27 @@
 <dt>Origin</dt><dd>Yang and Mills (1954); Glashow, Weinberg and Salam; division-algebra programme: Hurwitz (1898), Dixon (1994), Furey (2016), Chamseddine and Connes.</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-perspective">One spot, one facing: the forces</a>.</p>
 </section><section class="eqentry" id="e6">
-<h3>6. Matter</h3>
-<div class="eq">ψ̄ iγ<sup>μ</sup>D<sub>μ</sub> ψ</div>
+<h3>6. Matter and the Higgs doublet</h3>
+<div class="eq">Σ ψ̄ iγ<sup>μ</sup>D<sub>μ</sub> ψ + |DH|² − V(H)</div>
 <dl class="eqdl">
-<dt>What it does</dt><dd>The Dirac term for the quarks and leptons of all three generations. D<sub>μ</sub> couples matter to the forces.</dd>
-<dt>Role in the framework</dt><dd>Taken unchanged.</dd>
+<dt>What it does</dt><dd>The Dirac term for the quarks and leptons of all three generations, with D<sub>μ</sub> coupling matter to the forces, and the kinetic and potential terms of the Higgs doublet H.</dd>
+<dt>Role in the framework</dt><dd>Taken unchanged. The constant part of V(H) does not curve space (entry 2).</dd>
 <dt>Origin</dt><dd>Dirac (1928).</dd>
-</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-action">The master equation (the action)</a>.</p>
+</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-action">The master equations (the two actions)</a>.</p>
 </section><section class="eqentry" id="e7">
 <h3>7. Containment coupling</h3>
-<div class="eq">− g<sub>P</sub> P ψ̄<sub>q</sub>ψ<sub>q</sub></div>
+<div class="eq">− g<sub>P</sub> P q̄q   (effective action S<sub>eff</sub> only)</div>
 <dl class="eqdl">
-<dt>What it does</dt><dd>Couples quarks to the containment field. Where P = 1, quarks are heavy and cannot exist freely; where P = 0, inside a hadron, they move almost freely.</dd>
+<dt>What it does</dt><dd>Couples the quarks to the containment field inside hadrons and compact stars. Because P has mass dimension one, g<sub>P</sub> is a pure number.</dd>
 <dt>Role in the framework</dt><dd>This is how containment acts on quarks: the push of quark motion balances the pull of the field.</dd>
 <dt>Origin</dt><dd>Friedberg and Lee (1977).</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-containment">The containment field (the bubble wall)</a>.</p>
 </section><section class="eqentry" id="e8">
 <h3>8. Lepton masses</h3>
-<div class="eq">− (√2/v<sub>H</sub>) ℓ̄ S<sub>ℓ</sub>² ℓ H,  S<sub>ℓ</sub> = M₀ · circ(1, e<sup>iδ</sup>/√2, e<sup>−iδ</sup>/√2)</div>
+<div class="eq">− (√2/v<sub>H</sub>) L̄<sub>L</sub> S<sub>ℓ</sub>² e<sub>R</sub> H,  S<sub>ℓ</sub> = M₀ · circ(1, e<sup>iδ</sup>/√2, e<sup>−iδ</sup>/√2)</div>
 <dl class="eqdl">
-<dt>What it does</dt><dd>The Higgs coupling that gives the charged leptons their masses, written through a 3 × 3 circulant matrix of square-root masses.</dd>
-<dt>Role in the framework</dt><dd>This is the relational principle applied to three generations: equal self-terms, equal links of 1/√2 and a twist δ = 0.222222, a measured number equal to 2/9 to about one part in a million. One scale M₀ gives the electron, muon and tau masses to 0.003%. The same matrix applied to neutrinos is the source of the neutrino prediction.</dd>
+<dt>What it does</dt><dd>The Higgs coupling that gives the charged leptons their masses, written through a 3 × 3 circulant matrix whose eigenvalues are the square roots of the charged-lepton masses (so M₀ carries units of √mass). The term pairs the left-handed doublet L<sub>L</sub> with the right-handed singlet e<sub>R</sub>, as gauge symmetry requires.</dd>
+<dt>Role in the framework</dt><dd>This is the relational principle applied to three generations: equal self-terms, equal links of 1/√2 and a twist δ = 0.222222, a measured number equal to 2/9 to about one part in a million. One scale M₀ gives the electron, muon and tau masses to 0.003%. The matrix is a fixed relational matrix, not a field: the action records the pattern and does not supply a mechanism that produces it. The same matrix applied to neutrinos is the source of the neutrino prediction.</dd>
 <dt>Origin</dt><dd>Higgs, Englert, Brout, Guralnik, Hagen and Kibble (1964); Koide (1983); Foot (1994); Brannen (2006).</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-leptonmass">Lepton masses as a squared relation matrix</a>.</p>
 </section><section class="eqentry" id="e9">
@@ -106,6 +108,15 @@
 <dt>Origin</dt><dd>Yukawa (1935); Cabibbo (1963); Kobayashi and Maskawa (1973).</dd>
 </dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-press">The far-side press on the down quarks</a>.</p>
 </section>
+<section class="eqentry" id="e9a">
+<h3>9a. Far side and neutrinos</h3>
+<div class="eq">far-side terms,   − ½ (M<sub>N</sub> N̄<sup>c</sup>N + h.c.)</div>
+<dl class="eqdl">
+<dt>What it does</dt><dd>The far-side states, and the Majorana mass of the hidden neutrino partners. Each generation’s 27 holds, besides the 16 known states, the 10 of the far side and one neutral state.</dd>
+<dt>Role in the framework</dt><dd>The far-side 10 are spin-½ matter: a colourless weak pair and a coloured pair of charge ∓1/3 (the D states), each with both handednesses, so they take ordinary masses M<sub>L</sub> and M<sub>D</sub>. The Higgs doublet H is the separate spin-0 copy of the colourless part of the same numbers, as in the standard E6 construction; its coloured spin-0 parts are absent. M<sub>N</sub> is the Majorana mass of the hidden neutrino partners, written with N as a right-handed Weyl field and N<sup>c</sup> its conjugate.</dd>
+<dt>Origin</dt><dd>This framework (paper, Sections 3, 8 and 10); the E6 construction is standard.</dd>
+</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-leptonmass">Lepton masses as a squared relation matrix</a>.</p>
+</section>
 <h2>Part II. Equations used for comparison with experiment</h2>
 <section class="eqentry" id="e10">
 <h3>10. Relational distance</h3>
@@ -114,7 +125,7 @@
 <dt>What it does</dt><dd>Measures how far apart two masses are in a way that does not depend on units or on an overall scale.</dd>
 <dt>Role in the framework</dt><dd>Applied to every pair of the 19 known particles, it gives the particle-to-particle matrix (171 pairs), which is extended with antiparticles, decays, quarks and gluons.</dd>
 <dt>Origin</dt><dd>The logarithmic scale is standard in renormalisation; its use as a relational distance between particles is this framework's.</dd>
-</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-distance">Relational distance and the scale field</a>.</p>
+</dl><p class="note">Explained symbol by symbol and step by step: <a href="proofs.html#eq-distance">Relational distance</a>.</p>
 </section><section class="eqentry" id="e11">
 <h3>11. Koide relation</h3>
 <div class="eq">Q = (m<sub>e</sub> + m<sub>μ</sub> + m<sub>τ</sub>) / (√m<sub>e</sub> + √m<sub>μ</sub> + √m<sub>τ</sub>)² = 2/3</div>
